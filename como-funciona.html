@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> VIBRA | ¿Cómo funciona? </title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+   
+  <header>
+    <nav class="navbar">
+    <p><a href="index.html"><img src="img/vibra-logo.svg" alt="VIBRA" width="70"></a></p>
+      <ul class="nav-links">
+        <li><a href="como-funciona.html">COMO FUNCIONA</a></li>
+        <li><a href="modalidades.html">MODALIDADES</a></li>
+        <li><a href="a-quien-va.html">A QUIEN VA</a></li>
+        <li><a href="quienes-somos.html">QUIENES SOMOS</a></li>
+      </ul>
+    </nav>
+  </header>
+
+ <main>
+    
+   <section class="como-funciona">
+    <div class="contenido-como-funciona">
+      <h1>¿CÓMO FUNCIONA?</h1>
+      <p>En la musicoterapia se utilizan diversos tipos de instrumentos que pueden clasificarse en varias categorías:</p>
+    </div>
+   
+   
+   <!-- NUEVA SECCIÓN DEL CARRUSEL -->
+   
+   
+     <div class="instrumentos-section">
+       <div class="carousel-container">
+        <div class="carousel">
+          <div class="carousel-track" id="carouselTrack">
+
+            <!-- Slide 1: Instrumentos de Percusión -->
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <div class="slide-image">
+                  <img src="img/1-INSTRUMENTOS.jpg" alt="Instrumentos de Percusión">
+                </div>
+                <div class="slide-text">
+                  <h3>INSTRUMENTOS DE PERCUSIÓN</h3>
+                  <p>Estos son algunos de los instrumentos que se utilizan en percusión: Tambores, maracas, panderetas y xilófonos..</p>
+                  <p>Estos instrumentos ayudan a trabajar el ritmo y la coordinación.</p>
+                </div>
+              </div>
+            </div>
+            <!-- Slide 2: Instrumentos Melódicos -->
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <div class="slide-image">
+                  <img src="img/2-INSTRUMENTOS.jpg" alt="Instrumentos de Cuerda">
+                </div>
+                <div class="slide-text">
+                  <h3>INSTRUMENTOS DE CUERDA</h3>
+                  <p>Guitarras, violonchelos, arpas y ukeleles. Se utilizan para la expresión emocional y la creación de melodías. Es una de las categorías mas utilizadas.</p>
+                </div>
+              </div>
+            </div>
+            <!-- Slide 3: Instrumentos de Viento -->
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <div class="slide-image">
+                  <img src="img/3-INSTRUMENTOS.jpg" alt="Instrumentos de Viento">
+                </div>
+                <div class="slide-text">
+                  <h3>INSTRUMENTOS DE VIENTO</h3>
+                  <p>Flautas, saxofones y armónicas.
+       Estos instrumentos pueden facilitar la respiración y la relajación, por lo que puede facilitar mucho si tenes algun tipo de dificultad para estos.</p>
+                                  </div>
+              </div>
+            </div>
+            <!-- Slide 4: Instrumentos de Cuerda -->
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <div class="slide-image">
+                  <img src="img/4-INSTRUMENTOS.jpg" alt="Instrumentos Electrónicos">
+                </div>
+                <div class="slide-text">
+                  <h3>INSTRUMENTOS ELECTRÓNICOS</h3>
+                  <p>Sintetizadores y cajas de ritmos. Permiten la creación de sonidos y ambientes sonoros variados. Además de que estos son de fácil interpretación.</p>
+                                  </div>
+              </div>
+            </div>
+            <!-- Slide 5: Instrumentos Electrónicos -->
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <div class="slide-image">
+                  <img src="img/5-INSTRUMENTOS-100.jpg" alt="Voz">
+                </div>
+                <div class="slide-text">
+                  <h3>VOZ</h3>
+                  <p>La voz humana es uno gran instrumento fundamental en la musicoterapia,
+       utilizada para cantar, vocalizar y comunicarse con más personas.</p>
+                                  </div>
+              </div>
+            </div>
+          </div>
+          <!-- Botones de navegación -->
+          <button class="carousel-button prev" onclick="moveSlide(-1)">❮</button>
+          <button class="carousel-button next" onclick="moveSlide(1)">❯</button>
+        </div>
+        <!-- Indicadores -->
+        <div class="carousel-indicators">
+          <div class="indicator active" onclick="currentSlide(1)"></div>
+          <div class="indicator" onclick="currentSlide(2)"></div>
+          <div class="indicator" onclick="currentSlide(3)"></div>
+          <div class="indicator" onclick="currentSlide(4)"></div>
+          <div class="indicator" onclick="currentSlide(5)"></div>
+        </div>
+        <!-- Contador -->
+        <div class="carousel-counter">
+          <span id="currentSlideNum">1</span> / <span id="totalSlides">5</span>
+        </div>
+             </div>
+           </div>
+     </div>
+  </section>
+   
+      <script>
+     let currentSlideIndex = 0;
+     const slides = document.querySelectorAll('.carousel-slide');
+     const indicators = document.querySelectorAll('.indicator');
+     const totalSlides = slides.length;
+   
+     // Actualizar contador
+     document.getElementById('totalSlides').textContent = totalSlides;
+     function updateCarousel() {
+       const track = document.getElementById('carouselTrack');
+       const translateX = -currentSlideIndex * 100;
+       track.style.transform = `translateX(${translateX}%)`;
+   
+       // Actualizar indicadores
+       indicators.forEach((indicator, index) => {
+         indicator.classList.toggle('active', index === currentSlideIndex);
+       });
+   
+       // Actualizar contador
+       document.getElementById('currentSlideNum').textContent = currentSlideIndex + 1;
+     }
+     function moveSlide(direction) {
+       currentSlideIndex += direction;
+   
+       if (currentSlideIndex >= totalSlides) {
+         currentSlideIndex = 0;
+       } else if (currentSlideIndex < 0) {
+         currentSlideIndex = totalSlides - 1;
+       }
+   
+       updateCarousel();
+     }
+     function currentSlide(slideIndex) {
+       currentSlideIndex = slideIndex - 1;
+       updateCarousel();
+     }
+     // Auto-play del carrusel (opcional)
+     setInterval(() => {
+       moveSlide(1);
+     }, 5000); // Cambia cada 5 segundos
+     // Navegación con teclado
+     document.addEventListener('keydown', (e) => {
+       if (e.key === 'ArrowLeft') {
+         moveSlide(-1);
+       } else if (e.key === 'ArrowRight') {
+         moveSlide(1);
+       }
+     });
+     // Pausar auto-play al hacer hover
+     const carousel = document.querySelector('.carousel');
+     let autoPlayInterval;
+   
+     function startAutoPlay() {
+       autoPlayInterval = setInterval(() => {
+         moveSlide(1);
+       }, 5000);
+     }
+   
+     function stopAutoPlay() {
+       clearInterval(autoPlayInterval);
+     }
+   
+     carousel.addEventListener('mouseenter', stopAutoPlay);
+     carousel.addEventListener('mouseleave', startAutoPlay);
+   
+     // Iniciar auto-play
+     startAutoPlay();
+   </script>
+ </main>
+
+
+
+   <!-- PARTE INFERIOR FUCSIA -->
+    
+<footer>
+  <div class="footer-bottom">
+      <ul class="nav justify-content-center">
+        <li class="nav-item"><a href="como-funciona.html" class="nav-link">COMO FUNCIONA</a></li>
+        <li class="nav-item"><a href="modalidades.html" class="nav-link">MODALIDADES</a></li>
+        <li class="nav-item"><a href="a-quien-va.html" class="nav-link">A QUIEN VA</a></li>
+        <li class="nav-item"><a href="quienes-somos.html" class="nav-link">QUIENES SOMOS</a></li>
+      </ul>
+  
+      <p>© 2025 Company, Inc</p>
+    </div>
+</footer>

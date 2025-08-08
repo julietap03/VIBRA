@@ -1,0 +1,1014 @@
+/* BARRA DE NAVEGACIÓN */
+header {
+  background-color: #000;
+  padding: 10px 0;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.nav-links li a:hover {
+  color: #a3d5ff;
+}
+/* FIN BARRA DE NAVEGACIÓN */
+
+
+
+/* Footer NEWSLETTER y parte FUCSIA */
+.newsletter-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f8d24d;
+  padding: 60px 0 0 0;
+}
+
+.newsletter-box {
+  background-color: #fff5eb;
+  border-radius: 30px;
+  padding: 40px 50px;
+  max-width: 600px;
+  width: 100%;
+  margin-bottom: 60px
+}
+
+
+.newsletter-box h2 {
+  font-family:Arial, Helvetica, sans-serif;
+  font-size: 28px;
+  font-weight: 900;
+  margin-bottom: 30px;
+}
+
+.newsletter-box label {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  font-family: sans-serif;
+  color: #1d2b33;
+}
+
+.newsletter-box input {
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid #1d2b33;
+  background: transparent;
+  padding: 10px 0;
+  margin-bottom: 25px;
+  font-size: 16px;
+  font-family: sans-serif;
+  outline: none;
+}
+
+.newsletter-box button {
+  background-color: #5d5d5d;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 25px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.newsletter-box button:hover {
+  background-color: #3a3a3a;
+}
+
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f8d24d;
+}
+
+
+/* Parte fucsia debajo del newsletter */
+.footer-bottom {
+  width: 100%;
+  background-color: #e881ff;
+  padding: 20px 10px;
+  color: white;
+  text-align: center;
+}
+
+
+/* Lista de navegación */
+.footer-bottom .nav {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+/* Estilo de los links */
+.footer-bottom .nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-family: sans-serif;
+  font-size: 13px;
+}
+
+.footer-bottom .nav-link:hover {
+  text-decoration: underline;
+}
+
+/* Copyright */
+.footer-bottom p {
+  margin: 0;
+  font-size: 12px;
+  font-family:Arial, Helvetica, sans-serif
+}
+
+/* FIN Footer NEWSLETTER y parte FUCSIA */
+
+
+
+
+
+/* INICIO VIBRA */
+
+body.inicio{
+    background-color: #fff5e8;
+}
+
+/* Portada con imagen en HTML */
+.portada img {
+  display: block;
+  width: 100%;
+  height: 100vh;
+  object-fit:fill
+}
+
+
+/*main section*/
+
+.sectionuno {
+  background-color: #fff6ec;
+  padding: 60px 20px;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+.sectionuno p {
+  color: #1d2b33; 
+  font-size: 17px;
+  line-height: 1.5;
+  max-width: 800px;
+  margin: 0 auto;
+  white-space: pre-line; 
+}
+
+.sectionuno p strong {
+  font-weight: bold;
+}
+
+/* Portada con imagen en HTML */
+.segundaimagen img {
+  display: block;
+  width: 100%;
+  height: 100vh;
+  object-fit:fill
+}
+
+
+.sectiondos {
+  background-color: #f8d24d; 
+  padding: 20px 20px;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+.sectiondos p {
+  color: #1d2b33; 
+  font-size: 17px;
+  line-height: 1.5;
+  max-width: 800px;
+  margin: 0 auto;
+  white-space: pre-line; 
+}
+
+.sectiontres{
+    background-color: #f8d24d; 
+  padding: 10px 20px;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+.sectiontres p strong {
+  color: #5860ff; 
+  font-size: 17px;
+  line-height: 1.5;
+  max-width: 800px;
+  margin: 0 auto;
+  white-space: pre-line; 
+}
+
+/* Portada con imagen en HTML */
+.tercerimagen img {
+  background-color: #f8d24d;
+  display: block;
+  width: 100%;
+  height: 100vh;
+  object-fit:contain
+}
+.sectioncuatro {
+  background-color: #f8d24d;
+  background-image:url(03.inicio.jpg);
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: 1100px; 
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.contenedor {
+  max-width: 600px;
+  margin-left: 160px;
+  margin-right: 700px;
+  font-family: sans-serif;
+  color: #1d2b33;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+/* FIN INICIO VIBRA */
+
+
+
+
+/* QUIENES SOMOS */
+
+.quienessomosimg {
+  background-color: #7c88f2;
+  background-image: url(01.quienes-somos.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover; /* <- CAMBIO CLAVE */
+  min-height: 165vh;
+
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+}
+
+.contenido-quienes {
+  position: relative;
+  padding: 5rem 2rem;
+  max-width: 600px;
+  color: black;
+  font-family: sans-serif;
+}
+
+.contenido-quienes h1 {
+  font-size: 100px;
+  line-height: 1;
+  font-weight: 900;
+
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.contenido-quienes p {
+  font-size: 1rem;
+  line-height: 1.5;
+  font-family: Arial, Helvetica, sans-serif
+}
+
+/* SECCIÓN EQUIPO */
+.equipo {
+  background-color: #7c88f2; 
+  position:sticky;
+}
+
+.fondo-personajes {
+  position: relative;
+  width: 100%;
+  height: 60vh; 
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 50px 5%;
+  box-sizing: border-box;
+}
+
+/* TEXTOS */
+.texto-personaje {
+  width: 30%;
+  color: white;
+  text-align: center;
+  line-height: 1.5;
+  font-family: Arial, Helvetica, sans-serif
+}
+
+.texto-personaje h3 {
+  font-size: 80px;
+  margin-bottom: 10px;
+  font-family: Arial, Helvetica, sans-serif
+}
+
+
+
+.sectionquienes {
+  background-color: #7c88f2;
+  color: #fff5e8;
+  padding: 3rem 1rem;
+}
+
+.sectionquienes .contenido {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 17px;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  white-space: pre-line;
+  text-align: center; 
+}
+
+/* ===================== */
+/* RESPONSIVE DESIGN     */
+/* ===================== */
+
+/* TABLET: hasta 1024px */
+@media (max-width: 1024px) {
+  .contenido-quienes {
+    width: 50%;
+    top: 30%;
+  }
+
+  .contenido-quienes h1 {
+    font-size: 60px;
+  }
+
+  .fondo-personajes {
+    flex-direction: column;
+    height: auto;
+    padding: 40px 5%;
+    gap: 40px;
+  }
+
+  .texto-personaje {
+    width: 80%;
+  }
+
+  .texto-personaje h3 {
+    font-size: 60px;
+  }
+}
+
+/* MÓVIL GRANDE: hasta 768px */
+@media (max-width: 768px) {
+  .contenido-quienes {
+    width: 80%;
+    left: 10%;
+    top: 25%;
+  }
+
+  .contenido-quienes h1 {
+    font-size: 40px;
+  }
+
+  .contenido-quienes p {
+    font-size: 0.95rem;
+  }
+
+  .texto-personaje h3 {
+    font-size: 40px;
+  }
+
+  .sectionquienes .contenido {
+    font-size: 15px;
+    padding: 0 1rem;
+  }
+
+  .fondo-personajes {
+    gap: 30px;
+  }
+}
+
+/* MÓVIL PEQUEÑO: hasta 480px */
+@media (max-width: 480px) {
+  .quienessomosimg {
+    background-size: cover;
+    min-height: 100vh;
+    padding: 2rem 0;
+    align-items: flex-start;
+  }
+
+  .contenido-quienes {
+    width: 90%;
+    left: 5%;
+    top: 20%;
+  }
+
+  .contenido-quienes h1 {
+    font-size: 32px;
+  }
+
+  .contenido-quienes p {
+    font-size: 0.9rem;
+  }
+
+  .texto-personaje {
+    width: 100%;
+  }
+
+  .texto-personaje h3 {
+    font-size: 28px;
+  }
+
+  .sectionquienes .contenido {
+    font-size: 14px;
+  }
+
+  .navbar ul.nav-links {
+    flex-direction: column;
+    gap: 10px;
+    padding: 1rem;
+  }
+
+  .navbar ul.nav-links li a {
+    font-size: 16px;
+  }
+
+  .footer-bottom ul {
+    flex-direction: column;
+    gap: 8px;
+    padding: 1rem;
+  }
+}
+
+
+
+/* FIN QUIENES SOMOS */
+
+
+
+
+
+/* COMO FUNCIONA */
+
+.como-funciona {
+  background-image: url("../img/como-funciona-fondo-10.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  width: 100%;
+  padding: 100px 0; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; 
+  position: relative;
+}
+
+.como-funciona img {
+  position: absolute;
+    top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+}
+
+.como-funciona .contenido-como-funciona {
+ 
+  z-index: 1;
+  top: 20%;
+  left: 20%;
+  color: black;
+  width: 50%;
+  text-align: center;
+}
+
+
+.como-funciona .contenido-como-funciona h1 {
+  font-size: 100px;
+  font-weight: 900;
+  margin-bottom: 1rem;
+  Line-height: 1;
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.como-funciona .contenido-como-funciona P{
+  margin-top: 50px;
+  font-size: 25px;
+  line-height: 1.5;
+  font-family: Arial, Helvetica, sans-serif
+}
+
+/*CARROUSEL*/
+.instrumentos-section {
+      padding: 80px 0;
+      color: white;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2.5rem;
+      font-weight: 900;
+      margin-bottom: 50px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .carousel-container {
+      max-width: 1200px;
+      margin: auto;
+      position: relative;
+      padding: 20px;
+    }
+
+    .carousel {
+      position: relative;
+      width: 100%;
+      height: 500px;
+      overflow: hidden;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .carousel-track {
+      display: flex;
+      transition: transform 0.6s ease-in-out;
+      height: 100%;
+    }
+
+    .carousel-slide {
+      min-width: 100%;
+      height: 100%;
+      position: relative;
+      background-color: #fff5e8;
+    }
+
+    .slide-content {
+  display: flex;
+  align-items: center; 
+  justify-content: center;
+  height: 100%;
+  padding: 60px;
+  gap: 50px;
+}
+
+.slide-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;  
+  height: 100%;
+} 
+
+
+    .slide-image img {
+  width: 50%; 
+  object-fit: contain;
+  border-radius: 15px;
+ }
+
+    .slide-text {
+      flex: 1;
+      color: #1d2b33;
+    }
+
+    .slide-text h3 {
+      font-size: 2.2rem;
+      font-weight: 900;
+      margin-bottom: 20px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .slide-text p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      font-family: Arial, Helvetica, sans-serif;
+      margin-bottom: 15px;
+      margin-right: 30px;
+    }
+
+
+    .carousel-button {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0,0,0,0.7);
+      color: white;
+      border: none;
+      padding: 20px 25px;
+      cursor: pointer;
+      font-size: 24px;
+      border-radius: 50%;
+      transition: all 0.3s;
+      z-index: 10;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .carousel-button:hover {
+      background: rgba(0,0,0,0.9);
+      transform: translateY(-50%) scale(1.1);
+    }
+
+    .carousel-button.prev {
+      left: 20px;
+    }
+
+    .carousel-button.next {
+      right: 20px;
+    }
+
+    .carousel-indicators {
+      display: flex;
+      justify-content: center;
+      margin-top: 30px;
+      gap: 15px;
+    }
+
+    .indicator {
+      width: 15px;
+      height: 15px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.4);
+      cursor: pointer;
+      transition: all 0.3s;
+      border: 2px solid transparent;
+    }
+
+    .indicator.active {
+      background: white;
+      border-color: #f8d24d;
+      transform: scale(1.2);
+    }
+
+    .carousel-counter {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 1rem;
+      color: rgba(255,255,255,0.8);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    
+
+    /* FIN COMO FUNCIONA */
+
+
+
+/* MODALIDADES */
+
+.modalidades {
+  background-image: url("../img/modalidades.01-10.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 2000px; /* Fijás la altura a la altura real de la imagen */
+  width: 100%;
+}
+
+/*tarjetas*/
+.musicoterapiatarjetas {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding-top: 600px; /* ← AJUSTÁ ESTE VALOR según dónde arranca el texto en la imagen */
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.musicoterapiatarjeta {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.musicoterapiatarjeta h3 {
+  margin-top: 0;
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.musicoterapiatarjeta p {
+    margin-top: 10px;
+  font-size: 16px;
+  line-height: 1.5;
+font-family: Arial, Helvetica, sans-serif;
+
+}
+/*fin tarjetas*/
+
+/*texto violin*/
+
+.titulo-adaptable {
+  margin-top: 350px;
+  margin-left: 160px;
+  display: inline-block;
+  text-align: center;
+}
+
+.bloque {
+  display: inline-block;
+  color: white;
+  font-weight: bold;
+  font-size: 60px;
+  font-family: sans-serif;
+  padding: 10px 20px;
+  margin: 5px 0;
+  transform: rotate(-3deg);
+  display: block;
+  width: fit-content;
+}
+
+.terapia {
+  background-color: #c467c2;
+  transform: rotate(-4deg);
+}
+
+.adaptable {
+  background-color: #ea88ec;
+  transform: rotate(1.5deg);
+}
+
+
+.contenedorm {
+  margin-top: 20px;
+  max-width: 600px;
+  margin-left: 160px;
+  margin-right: 700px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1d2b33;
+  font-size: 25px;
+  line-height: 1.5;
+}
+
+.titulo-adaptable-contenedor {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-left: 160px;
+  margin-top: 400px;
+}
+
+/* fin texto violin*/
+
+
+/* RESPONSIVE MODALIDADES*/
+/* TABLET */
+@media (max-width: 1024px) {
+  .titulo-adaptable {
+    margin-left: 40px;
+    margin-top: 200px;
+    font-size: 40px;
+  }
+
+  .contenedorm {
+    margin-left: 40px;
+    margin-right: 40px;
+    font-size: 20px;
+  }
+}
+
+/* CELULAR */
+@media (max-width: 600px) {
+  .modalidades {
+    height: auto;
+    padding-bottom: 100px;
+  }
+
+  .musicoterapiatarjetas {
+    padding-top: 400px;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .titulo-adaptable {
+    margin-top: 100px;
+    margin-left: 20px;
+    font-size: 32px;
+  }
+
+  .bloque {
+    font-size: 36px;
+    padding: 8px 16px;
+  }
+
+  .contenedorm {
+    margin-left: 20px;
+    margin-right: 20px;
+    font-size: 18px;
+  }
+}
+
+/* FIN MODALIDADES */
+
+
+
+/*A QUIEN VA*/
+.a-quien-va {
+  background-image: url("a-quien-va-04.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding-bottom: 60px;
+  width: 100%;
+
+  display:flex;
+  justify-content: center; /* Centra horizontalmente */
+  text-align: center;      /* Centra el texto */
+}
+.titulo-a-quien-va {
+ 
+  color: rgb(255, 255, 255);
+  width: 80%;
+  text-align: center;
+  margin-top: 100px;
+}
+
+
+.titulo-a-quien-va h1 {
+  font-size: 60px;
+  font-weight: 800;
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.titulo-a-quien-va h2{
+  margin-top: 20px;
+  font-size: 20px;
+  line-height: 1.5;
+  font-family: Arial, Helvetica, sans-serif
+}
+
+.titulo-a-quien-va P{
+  margin-top: 40px;
+  font-size: 20px;
+  line-height: 1.5;
+  font-family: Arial, Helvetica, sans-serif
+}
+
+
+/* TARJETAS ENFERMEDADES / TRASTORNOS */
+
+.contenedor-tarjeta {
+  width: 100%;
+  max-width: 1200px;       /* ancho máximo del contenido */
+  margin: 0 auto;           /* centra horizontalmente */
+  padding: 0 20px;          /* padding lateral */
+  display: flex;
+  flex-direction: column;   /* apila elementos verticalmente */
+  align-items: center;      /* centra horizontalmente todo */
+  text-align: center;       /* centra el texto */
+}
+.tarjetas-condiciones {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  padding: 100px 40px;
+  flex-wrap: wrap;
+}
+
+.tarjeta {
+ margin-top: 600px;
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.tarjeta h3 {
+  color: #d96de9; /* rosa fuerte */
+  font-size: 24px;
+  font-weight: 900;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.tarjeta img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.tarjeta p {
+  margin-top: 10px;
+  font-size: 16px;
+  line-height: 1.6;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #000;
+}
+
+
+/* ===================== */
+/* RESPONSIVE A QUIEN VA */
+/* ===================== */
+
+/* TABLET */
+@media (max-width: 1024px) {
+  .titulo-a-quien-va h1 {
+    font-size: 44px;
+  }
+
+  .titulo-a-quien-va h2,
+  .titulo-a-quien-va p {
+    font-size: 18px;
+  }
+
+  .tarjetas-condiciones {
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px;
+    gap: 40px;
+  }
+
+  .tarjeta {
+    width: 90%;
+    max-width: 400px;
+  }
+}
+
+/* MÓVIL */
+@media (max-width: 600px) {
+  .titulo-a-quien-va {
+    margin-top: 60px;
+    width: 90%;
+  }
+
+  .titulo-a-quien-va h1 {
+    font-size: 32px;
+  }
+
+  .titulo-a-quien-va h2,
+  .titulo-a-quien-va p {
+    font-size: 16px;
+  }
+
+  .tarjetas-condiciones {
+    flex-direction: column;
+    gap: 30px;
+    padding: 40px 10px;
+  }
+
+  .tarjeta {
+    width: 100%;
+    padding: 20px;
+    margin-top: 20px;
+  }
+
+  .tarjeta h3 {
+    font-size: 20px;
+  }
+
+  .tarjeta p {
+    font-size: 15px;
+  }
+}
+
+
+/*FIN A QUIEN VA*/
+
